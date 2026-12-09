@@ -1,1 +1,0 @@
-See docs/GROUP_CONTRIBUTION_GUIDE.md and sql/README_SQL_SPLIT.md
